@@ -8,6 +8,8 @@ Oxlint config for @mizdra
 npm i -D @mizdra/oxlint-config
 ```
 
+This config enables type-aware linting, so either `oxlint-tsgolint` or `tsrs` is required.
+
 ## Usage
 
 ```ts
