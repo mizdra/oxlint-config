@@ -8,6 +8,14 @@ Oxlint config for @mizdra
 npm i -D @mizdra/oxlint-config
 ```
 
+This config enables type-aware linting (`options.typeAware: true`). If you run the `oxlint` CLI directly, also install `oxlint-tsgolint`, which provides the type-aware linting backend:
+
+```bash
+npm i -D oxlint-tsgolint
+```
+
+If you run Oxlint through Vite+ (`vp lint` / `vp check`), you do not need `oxlint-tsgolint`, because Vite+ provides its own type-aware linting backend.
+
 ## Usage
 
 ```ts
